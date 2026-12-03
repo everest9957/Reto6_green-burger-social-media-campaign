@@ -64,15 +64,19 @@ Contenido Original: Los 5 posts incluyen textos creativos, hashtags relevantes y
 
 Automatización Exitosa: El script de Python permitió una conversión limpia y sin pérdida de calidad del archivo PowerPoint a PDF.
 
-📂 Estructura del Proyecto
-text
+## 📂 Estructura del Proyecto
+
+```text
 📁 CursoMarketingyEstrategiaDigital6/
 │
 ├── 📄 Plan_de_Acción_Green_Burger.pptx   # Presentación original (editable)
 ├── 📄 Plan_de_Acción_Green_Burger.pdf    # Documento final para portfolio
 ├── 🐍 convertir.py                        # Script de Python para la conversión
 └── 📄 README.md                           # Este archivo
+
+```
 🧰 Herramientas Utilizadas
+
 Google Gemini: Generación de textos, prompts y estructura de la campaña.
 
 Canva / PowerPoint: Maquetación de las diapositivas y diseño visual.
