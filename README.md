@@ -52,6 +52,9 @@ Para garantizar la entrega del documento final en el formato solicitado, se impl
 import comtypes.client
 presentation.SaveAs(ruta_pdf, FileFormat=32) # 32 = PDF
 
+```
+
+
 📊 Resultados Obtenidos
 Documento Final: Se generó una presentación profesional de 9 diapositivas en formato PDF (Plan_de_Acción_Green_Burger.pdf) que cumple con todos los requisitos del reto.
 
